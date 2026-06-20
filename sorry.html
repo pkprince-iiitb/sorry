@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I'm Sorry, Tannu! 🌸</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #ffe5ec, #ffc2d1);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* Background Decorations */
+        .decorations {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .floating-emoji {
+            position: absolute;
+            font-size: 2rem;
+            animation: float 6s infinite ease-in-out;
+            opacity: 0.6;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(15deg); }
+        }
+
+        /* Container & Slides */
+        .card-container {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            width: 90%;
+            max-width: 500px;
+            height: 460px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(251, 111, 146, 0.3);
+            border: 2px solid #ff85a1;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            z-index: 10;
+        }
+
+        .slide {
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+            width: 100%;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .slide.active {
+            display: flex;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Elements Styling */
+        .graphic {
+            font-size: 4.5rem;
+            margin-bottom: 15px;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.08); }
+        }
+
+        h1 {
+            color: #ff477e;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: #4a4a4a;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        /* Navigation Buttons */
+        .navigation {
+            display: flex;
+            gap: 15px;
+            width: 100%;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        button {
+            background-color: #ff7096;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 1rem;
+            font-weight: bold;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(255, 112, 150, 0.3);
+        }
+
+        button:hover {
+            background-color: #ff477e;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(255, 71, 126, 0.4);
+        }
+
+        button:disabled {
+            background-color: #ffccd5;
+            color: #ff85a1;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+
+        /* Final Slide Special Button */
+        .forgive-btn {
+            background: linear-gradient(45deg, #ff477e, #ff7096);
+            padding: 15px 40px;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Decorative Floating Flowers and Hearts -->
+    <div class="decorations">
+        <span class="floating-emoji" style="top: 10%; left: 10%; animation-delay: 0s;">🌸</span>
+        <span class="floating-emoji" style="top: 20%; right: 15%; animation-delay: 1.5s;">💖</span>
+        <span class="floating-emoji" style="bottom: 15%; left: 15%; animation-delay: 0.5s;">💝</span>
+        <span class="floating-emoji" style="bottom: 20%; right: 10%; animation-delay: 2s;">🌹</span>
+        <span class="floating-emoji" style="top: 50%; left: 5%; animation-delay: 2.5s;">💐</span>
+        <span class="floating-emoji" style="top: 45%; right: 5%; animation-delay: 1s;">🌺</span>
+    </div>
+
+    <!-- Main Card Container -->
+    <div class="card-container">
+        
+        <!-- Slide 1 -->
+        <div class="slide active">
+            <div class="graphic">🥺🌸</div>
+            <h1>Hey Tannu...</h1>
+            <p>I hate it when things aren't right between us. I put together this page because regular words just aren't enough to show you how genuinely sorry I am.</p>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="slide">
+            <div class="graphic">💐❤️💐</div>
+            <h1>Prince Messed Up</h1>
+            <p>You mean the world to me, Tannu, and hurting your feelings is the last thing I ever wanted to do. I value our friendship way too much to let a mistake stand in our way.</p>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="slide">
+            <div class="graphic">🌷✨🌷</div>
+            <h1>Memories We Share</h1>
+            <p>From all our crazy inside jokes to the endless late-night roasts, your friendship is completely irreplaceable. I really miss my favorite person.</p>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="slide">
+            <div class="graphic">💖🌹💖</div>
+            <h1>Forgive Prince?</h1>
+            <p>Can we please lock this fight behind us, throw away the key, and go back to being the chaotic duo that we are?</p>
+            <div style="margin-top: 20px;">
+                <button class="forgive-btn" onclick="forgiven()">Yes, I Forgive You, Prince! 🤗</button>
+            </div>
+        </div>
+
+        <!-- Navigation Controls -->
+        <div class="navigation" id="nav-controls">
+            <button id="prevBtn" onclick="changeSlide(-1)" disabled>Previous</button>
+            <button id="nextBtn" onclick="changeSlide(1)">Next 🌸</button>
+        </div>
+    </div>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+
+        function changeSlide(direction) {
+            slides[currentSlide].classList.remove('active');
+            currentSlide += direction;
+            slides[currentSlide].classList.add('active');
+
+            // Handle button states
+            prevBtn.disabled = currentSlide === 0;
+            
+            if (currentSlide === slides.length - 1) {
+                nextBtn.style.display = 'none';
+            } else {
+                nextBtn.style.display = 'inline-block';
+                nextBtn.innerText = 'Next 🌸';
+            }
+        }
+
+        function forgiven() {
+            const container = document.querySelector('.card-container');
+            container.innerHTML = `
+                <div class="slide active">
+                    <div class="graphic">🎉🥳💖</div>
+                    <h1 style="color: #ff477e;">Tannu & Prince: Besties Forever!</h1>
+                    <p>You are officially the best human being on this planet, Tannu. Thank you for understanding! Normal bestie chaos resumes right now! 🌸✨</p>
+                </div>
+            `;
+            
+            // Trigger a burst of floating hearts/flowers
+            for (let i = 0; i < 20; i++) {
+                createBurstEmoji();
+            }
+        }
+
+        function createBurstEmoji() {
+            const emojis = ['🌸', '💖', '💝', '🌹', '✨', '💐'];
+            const emoji = document.createElement('span');
+            emoji.className = 'floating-emoji';
+            emoji.innerText = emojis[Math.floor(Math.random() * emojis.length)];
+            emoji.style.left = Math.random() * 100 + 'vw';
+            emoji.style.top = Math.random() * 100 + 'vh';
+            emoji.style.transform = 'scale(' + (Math.random() * 1.5 + 0.5) + ')';
+            document.body.appendChild(emoji);
+        }
+    </script>
+</body>
+</html>
